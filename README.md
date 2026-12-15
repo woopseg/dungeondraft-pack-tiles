@@ -1,6 +1,6 @@
 # Dungeondraft Pack Tiles
 
-Foundry VTT v13/v14, any game system. Browse Dungeondraft asset packs (`.dungeondraft_pack`) and place their **objects** on a scene as tiles. No external server.
+Foundry VTT v13/v14, any game system. Browse Dungeondraft asset packs (`.dungeondraft_pack`) and place their **objects** on a scene as tiles. No external server. !!! Bring your own paks, no packs are provided alongside the module !!!
 
 ## Use
 1. Enable the module. As GM open the Tiles toolbar and press the cubes button, or Game Settings > Configure Settings > Dungeondraft Pack Tiles > Open browser.
