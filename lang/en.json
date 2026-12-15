@@ -1,0 +1,75 @@
+{
+  "DDPT": {
+    "Title": "Dungeondraft Pack Tiles",
+    "Open": "Open browser",
+    "GMOnly": "Only the GM can use Dungeondraft Pack Tiles.",
+    "NoScene": "Open a scene first.",
+    "PlaceFailed": "Could not place the tile: {error}",
+    "NoPacks": "No packs imported yet",
+    "ImportFolder": "Import from folder",
+    "ImportFolderHint": "Choose the folder that holds your .dungeondraft_pack files",
+    "ImportFilesHint": "Choose individual .dungeondraft_pack files",
+    "Refresh": "Reload the list of packs",
+    "Search": "Search: table, *able, table*, *tab*",
+    "AllTags": "All tags",
+    "AllFolders": "All folders",
+    "Empty": "Import a pack to start: use \"Import from folder\" above.",
+    "NoMatch": "Nothing matches the filter.",
+    "ShowMore": "Show {n} more",
+    "NoPackFiles": "No .dungeondraft_pack files found there.",
+    "Objects": "{n} objects",
+    "Importing": "Importing…",
+    "ImportDone": "uploaded {up}, already there {skip}, failed {fail}",
+    "ImportFinished": "Dungeondraft Pack Tiles: import finished",
+    "Import": "Import selected",
+    "Elevation": "Elevation",
+    "Scale": "Scale %",
+    "Tint": "Tint (colorable)",
+    "Snap": "Snap to grid",
+    "RandomRotate": "Random rotation",
+    "RandomMirror": "Random mirror",
+    "Foreground": "Foreground",
+    "Hint": "Click an asset, then click the map. {rotate} rotate, {mirror} mirror, {scale} scale, Shift = no snap, Esc or right-click to stop. Keys can be changed in Configure Controls.",
+    "Placing": "Placing: {name}. Click the map. Q/E rotate, M mirror, [ ] scale, Shift = no snap, Esc or right-click to stop.",
+    "Settings": {
+      "RootDir": {
+        "Name": "Folder for imported assets",
+        "Hint": "Folder inside the Foundry data source where unpacked assets are stored."
+      },
+      "Source": {
+        "Name": "File source",
+        "Hint": "Usually \"data\". Use \"forgevtt\" on The Forge, or \"s3\" for S3 storage."
+      },
+      "PxPerCell": {
+        "Name": "Pixels per grid square in the art",
+        "Hint": "Dungeondraft art is drawn at 256 pixels per square. Change this if a pack looks too big or too small."
+      },
+      "Snap": {
+        "Name": "Snap to grid"
+      },
+      "RotateStep": {
+        "Name": "Rotation step (degrees)",
+        "Hint": "How far Q and E rotate the object."
+      },
+      "Open": {
+        "Hint": "Open the asset browser and import Dungeondraft packs."
+      }
+    },
+    "Recent": "Recently used",
+    "RecentEmpty": "Nothing placed yet. Assets you place appear here.",
+    "ClearRecent": "Clear the recently used list",
+    "Contents": "Pack contents preview",
+    "StartFailed": "Could not start placing: {error}",
+    "Auto": "auto",
+    "ElevationHint": "Empty = the bottom of the level you are viewing",
+    "AllPacks": "All packs",
+    "OpenFailed": "Could not open the pack browser: {error}",
+    "Keys": {
+      "RotateLeft": "Pack tiles: rotate left",
+      "RotateRight": "Pack tiles: rotate right",
+      "Mirror": "Pack tiles: mirror",
+      "ScaleDown": "Pack tiles: smaller",
+      "ScaleUp": "Pack tiles: larger"
+    }
+  }
+}

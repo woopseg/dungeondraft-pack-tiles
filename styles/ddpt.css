@@ -1,0 +1,22 @@
+.ddpt .window-content { padding: 0; overflow: hidden; }
+.ddpt .ddpt-root { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 8px; box-sizing: border-box; }
+.ddpt .ddpt-toolbar, .ddpt .ddpt-filters { display: flex; gap: 6px; align-items: center; }
+.ddpt .ddpt-toolbar select, .ddpt .ddpt-filters input, .ddpt .ddpt-filters select { flex: 1; min-width: 0; }
+.ddpt .ddpt-toolbar button { flex: 0 0 auto; width: auto; white-space: nowrap; }
+.ddpt .ddpt-import { border: 1px solid var(--color-border-light-tertiary, #888); border-radius: 4px; padding: 6px; display: flex; flex-direction: column; gap: 4px; max-height: 30%; overflow: auto; }
+.ddpt .ddpt-row { display: flex; gap: 8px; align-items: center; }
+.ddpt .ddpt-row .ddpt-info { margin-left: auto; opacity: 0.8; font-size: 0.85em; }
+.ddpt .ddpt-grid { flex: 1; overflow-y: auto; display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 6px; align-content: start; min-height: 0; }
+.ddpt .ddpt-item { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 4px; height: auto; line-height: 1.1; cursor: pointer; }
+.ddpt .ddpt-item img { width: 80px; height: 80px; object-fit: contain; border: none; background: rgba(128, 128, 128, 0.18); border-radius: 3px; }
+.ddpt .ddpt-item span { font-size: 0.75em; max-width: 86px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ddpt .ddpt-item.active { outline: 2px solid var(--color-warm-2, #ff6400); }
+.ddpt .ddpt-more, .ddpt .ddpt-empty { grid-column: 1 / -1; }
+.ddpt .ddpt-options { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; font-size: 0.9em; }
+.ddpt .ddpt-options label { display: inline-flex; gap: 4px; align-items: center; }
+.ddpt .ddpt-options input[type="number"] { width: 60px; }
+.ddpt .ddpt-status { font-size: 0.85em; opacity: 0.85; }
+.ddpt .ddpt-sheet summary { cursor: pointer; font-size: 0.9em; opacity: 0.9; }
+.ddpt .ddpt-sheet img { display: block; width: 100%; max-width: 576px; margin: 4px auto 0; border: none; background: rgba(128, 128, 128, 0.18); border-radius: 4px; }
+
+.ddpt .ddpt-item .ddpt-from { display: block; font-size: 0.7em; opacity: 0.6; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
