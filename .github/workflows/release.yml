@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - ".source-package.zip"
+      - ".source-package.part*.b64"
       - ".github/workflows/release.yml"
   workflow_dispatch:
 
@@ -26,10 +26,13 @@ jobs:
         run: |
           set -euo pipefail
 
-          if [[ -f ".source-package.zip" ]]; then
+          shopt -s nullglob
+          parts=(.source-package.part*.b64)
+          if (( ${#parts[@]} > 0 )); then
+            cat "${parts[@]}" | base64 --decode > /tmp/ddpt-source.zip
             rm -rf /tmp/ddpt-source
             mkdir -p /tmp/ddpt-source
-            unzip -q ".source-package.zip" -d /tmp/ddpt-source
+            unzip -q /tmp/ddpt-source.zip -d /tmp/ddpt-source
 
             mapfile -t manifests < <(find /tmp/ddpt-source -mindepth 2 -maxdepth 4 -type f -name module.json)
             if [[ "${#manifests[@]}" -ne 1 ]]; then
@@ -46,7 +49,7 @@ jobs:
             fi
 
             cp -a "$source_dir/." .
-            rm -f ".source-package.zip"
+            rm -f "${parts[@]}"
           fi
 
           test -f module.json
